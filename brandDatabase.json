@@ -35,10 +35,16 @@
     "servisi": [
       {
         "service": "Singuli servis",
-        "address": "Primorska 5, 10000 Zagreb",
+        "address": "Primorska 3, 10000 Zagreb",
         "kontakt": "info@singuli.hr",
         "napomena": "Neki artikli se mijenjaju 1za1, ostalo se šalje u servis"
       },
+      {
+        "service": "Singuli servis",
+        "address": "Josipa Strganca 12, 10000 Zagreb-Špansko",
+        "kontakt": "info@singuli.hr",
+        "napomena": "Neki artikli se mijenjaju 1za1, ostalo se šalje u servis"
+      }
       {
         "service": "Singuli servis",
         "address": "Antuna Gustava Matoša 171, 21210 Solin",
